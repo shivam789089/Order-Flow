@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "_i1R7p-Qg8FIH5rqHqh9n"
+uri = "file://artifacts/shop/public/products/acoustic-pour-over-kettle.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "-pexzQU0-GdG3C8pQ-Sjq"
+uri = "file://artifacts/shop/public/products/linen-throw-blanket.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "ofJfDwoyqaMROYzAyBKl8"
+uri = "file://artifacts/shop/public/products/walnut-desk-lamp.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "oDsxgzZP4ZNt-mop9pmAE"
+uri = "file://artifacts/shop/public/products/espresso-bean-sample-pack.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "g5mXaVA9v9dexyX-RqsoV"
+uri = "file://artifacts/shop/public/products/brushed-steel-watch.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "_J1SdYX4bq88J-QtcXqdL"
+uri = "file://artifacts/shop/public/products/field-notes-notebook-set.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "GEgXdWBBlVT48zKoNHb41"
+uri = "file://artifacts/shop/public/products/ceramic-mug-sand.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "alPX0O8A7Rt7_SWE6EeRN"
+uri = "file://artifacts/shop/public/products/merino-crew-sweater.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "YjJaJYvSmSGE98LIHmm9w"
+uri = "file://artifacts/shop/public/products/leather-card-wallet.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "l67CHPMq7Ai5BtBraM0Up"
+uri = "file://artifacts/shop/public/products/cast-iron-skillet-10in.png"
+type = "image"
+title = "generated_image"
